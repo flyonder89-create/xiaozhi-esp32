@@ -170,7 +170,7 @@ class StartupWakeWordHintTests(unittest.TestCase):
                 assert(!app.pending_startup_wake_word_hint_);
                 assert(display->messages.size() == 1);
                 assert(display->messages[0].first == "assistant");
-                assert(display->messages[0].second == "Say \"Hi,ESP / Alexa\" to wake me.");
+                assert(display->messages[0].second == "喊「Hi,ESP / Alexa」叫我起床");
                 assert(display->status == "Standby");
                 app.ShowStartupWakeWordHint();
                 assert(display->messages.size() == 1);
@@ -212,7 +212,7 @@ class StartupWakeWordHintTests(unittest.TestCase):
                 chinese.ShowStartupWakeWordHint();
                 assert(display->messages.size() == 1);
                 assert(display->messages[0].first == "assistant");
-                assert(display->messages[0].second == "说「你好小智」就能唤醒我。");
+                assert(display->messages[0].second == "喊「你好小智」叫我起床");
                 display->SetChatMessage("assistant", "New reply");
                 display->SetChatMessage("system", "New alert");
                 advance_time(5000000);
