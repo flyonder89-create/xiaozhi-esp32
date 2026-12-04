@@ -4,4 +4,4 @@
 产品链接：
 https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.85B.htm
 
-<!-- kid-theme: trigger CI build -->
+<!-- kid-theme: custom kid-friendly firmware build (space theme + cute Chinese UI text) -->
